@@ -1,5 +1,5 @@
 {
-  "version": "0.5.9",
+  "version": "0.5.2",
   "url": "https://raw.githubusercontent.com/Kekimer/MochiReader/main/mochireader.xtapp",
   "notes": "Сильно ускорен холодный старт приложения и открытие проиндексированных книг."
 }
